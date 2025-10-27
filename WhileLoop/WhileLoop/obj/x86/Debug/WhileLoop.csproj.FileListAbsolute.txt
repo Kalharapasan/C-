@@ -1,0 +1,4 @@
+E:\Software_Project\C#\BASICS\Tutorial 1\WhileLoop\WhileLoop\bin\Debug\WhileLoop.exe
+E:\Software_Project\C#\BASICS\Tutorial 1\WhileLoop\WhileLoop\bin\Debug\WhileLoop.pdb
+E:\Software_Project\C#\BASICS\Tutorial 1\WhileLoop\WhileLoop\obj\x86\Debug\WhileLoop.exe
+E:\Software_Project\C#\BASICS\Tutorial 1\WhileLoop\WhileLoop\obj\x86\Debug\WhileLoop.pdb

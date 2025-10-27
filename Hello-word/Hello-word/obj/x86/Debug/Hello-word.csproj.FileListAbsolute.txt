@@ -1,0 +1,4 @@
+E:\Software_Project\C#\BASICS\Tutorial 1\Hello-word\Hello-word\bin\Debug\Hello-word.exe
+E:\Software_Project\C#\BASICS\Tutorial 1\Hello-word\Hello-word\bin\Debug\Hello-word.pdb
+E:\Software_Project\C#\BASICS\Tutorial 1\Hello-word\Hello-word\obj\x86\Debug\Hello-word.exe
+E:\Software_Project\C#\BASICS\Tutorial 1\Hello-word\Hello-word\obj\x86\Debug\Hello-word.pdb

@@ -1,0 +1,4 @@
+E:\Software_Project\C#\BASICS\Tutorial 1\Classes\Classes\bin\Debug\Classes.exe
+E:\Software_Project\C#\BASICS\Tutorial 1\Classes\Classes\bin\Debug\Classes.pdb
+E:\Software_Project\C#\BASICS\Tutorial 1\Classes\Classes\obj\x86\Debug\Classes.exe
+E:\Software_Project\C#\BASICS\Tutorial 1\Classes\Classes\obj\x86\Debug\Classes.pdb

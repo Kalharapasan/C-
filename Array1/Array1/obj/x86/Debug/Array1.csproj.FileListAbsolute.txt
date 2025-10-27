@@ -1,0 +1,4 @@
+E:\Software_Project\C#\BASICS\Tutorial 1\Array1\Array1\bin\Debug\Array1.exe
+E:\Software_Project\C#\BASICS\Tutorial 1\Array1\Array1\bin\Debug\Array1.pdb
+E:\Software_Project\C#\BASICS\Tutorial 1\Array1\Array1\obj\x86\Debug\Array1.exe
+E:\Software_Project\C#\BASICS\Tutorial 1\Array1\Array1\obj\x86\Debug\Array1.pdb

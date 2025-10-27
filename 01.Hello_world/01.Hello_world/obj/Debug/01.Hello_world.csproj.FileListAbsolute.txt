@@ -1,0 +1,6 @@
+E:\Software_Project\C#\BASICS\01.Hello_world\01.Hello_world\bin\Debug\01.Hello_world.exe.config
+E:\Software_Project\C#\BASICS\01.Hello_world\01.Hello_world\bin\Debug\01.Hello_world.exe
+E:\Software_Project\C#\BASICS\01.Hello_world\01.Hello_world\bin\Debug\01.Hello_world.pdb
+E:\Software_Project\C#\BASICS\01.Hello_world\01.Hello_world\obj\Debug\01.Hello_world.csprojResolveAssemblyReference.cache
+E:\Software_Project\C#\BASICS\01.Hello_world\01.Hello_world\obj\Debug\01.Hello_world.exe
+E:\Software_Project\C#\BASICS\01.Hello_world\01.Hello_world\obj\Debug\01.Hello_world.pdb

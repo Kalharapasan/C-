@@ -1,0 +1,4 @@
+E:\Software_Project\C#\BASICS\Tutorial 1\ArryraAndMETHODS\ArryraAndMETHODS\bin\Debug\ArryraAndMETHODS.exe
+E:\Software_Project\C#\BASICS\Tutorial 1\ArryraAndMETHODS\ArryraAndMETHODS\bin\Debug\ArryraAndMETHODS.pdb
+E:\Software_Project\C#\BASICS\Tutorial 1\ArryraAndMETHODS\ArryraAndMETHODS\obj\x86\Debug\ArryraAndMETHODS.exe
+E:\Software_Project\C#\BASICS\Tutorial 1\ArryraAndMETHODS\ArryraAndMETHODS\obj\x86\Debug\ArryraAndMETHODS.pdb
